@@ -1,0 +1,5 @@
+Vendor onboarding. A food vendor must provide a business name, a working phone
+number, opening hours and a menu with photos before going live. The operations
+team verifies the kitchen location and checks that menu prices match the prices
+charged at checkout. Vendors receive payouts weekly after completed deliveries.
+A vendor with repeated late preparation is paused and coached before returning.

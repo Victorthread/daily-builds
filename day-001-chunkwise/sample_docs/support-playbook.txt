@@ -1,0 +1,5 @@
+Support playbook. When a customer reports a missing item, support checks the
+order timeline, the rider handover note and the kitchen packing list before
+replying. Missing items are credited to the wallet or redelivered, based on the
+customer choice. Payment disputes are checked against the verified payment
+webhook record, because a screenshot alone is not proof of payment.

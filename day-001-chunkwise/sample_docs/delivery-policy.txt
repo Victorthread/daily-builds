@@ -1,0 +1,6 @@
+Delivery policy. Orders placed before 4pm are prepared the same day. Riders collect
+parcels from the kitchen hub and deliver within the city in 45 to 90 minutes.
+If a rider cannot reach the customer after two calls, the parcel returns to the hub
+and support sends a message to reschedule. Delivery fees are calculated on the
+server from distance and parcel size, never from prices sent by the phone app.
+Refunds for damaged food require a photo within two hours of delivery.
