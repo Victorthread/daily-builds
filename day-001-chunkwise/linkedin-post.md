@@ -1,21 +1,18 @@
-Day 1 of building in public. 🛠️
+Most document chatbots fail quietly. The AI answers confidently, but it was
+handed the wrong pieces of your documents.
 
-Today I built **Chunkwise** — a tiny simulator of how a document chatbot
-actually finds its answers.
-
-Most people imagine the AI reads everything. It shouldn't.
+That is the problem Chunkwise makes visible.
 
 Chunkwise splits documents into small pieces, scores each piece against your
-question, and returns only the best matches — with their sources attached.
-No API key. No black box. Just the retrieval step, made visible.
+question, and returns only the best matches with their sources attached. You
+can see exactly what the AI would be given, and what it would never see.
 
-The lesson that stayed with me: answer quality is decided *before* the AI
-speaks. Chunk size, overlap and scoring quietly determine whether a correct
+No API key. No black box. Just the retrieval step, open for inspection.
+
+If your chatbot gives wrong answers, the fault is often not the model. It is
+the retrieval. Chunk size, overlap and scoring decide whether a correct
 answer is even possible.
 
-One small project every day, while I train in AI, automation and
-cybersecurity. Code is on my GitHub (Victorthread/daily-builds).
+Try it, break it, tell me where it fails: github.com/Victorthread/daily-builds
 
-What should Day 2 explore?
-
-#BuildInPublic #AI #RAG #SoftwareEngineering #DevOps
+#AI #RAG #SoftwareEngineering
