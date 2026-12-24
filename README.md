@@ -9,6 +9,6 @@ animated explainer. Small enough to finish. Real enough to learn from.
 | Day | Project | What it teaches |
 |---|---|---|
 | 001 | [Chunkwise](day-001-chunkwise/) | How document chatbots retrieve before they answer (RAG foundations) |
-| 002 | [ReadyCheck](day-002-readycheck/) | Scoring workflows for agent readiness before building (pain, pattern, data, evals, risk) |
+| 002 | [Vettaro](day-002-vettaro/) | Scoring workflows for agent readiness before building (pain, pattern, data, evals, risk) |
 
 > There is nothing beautiful about running code and a complaining user.
