@@ -10,5 +10,6 @@ animated explainer. Small enough to finish. Real enough to learn from.
 |---|---|---|
 | 001 | [Chunkwise](day-001-chunkwise/) | How document chatbots retrieve before they answer (RAG foundations) |
 | 002 | [Vettaro](day-002-vettaro/) | Scoring workflows for agent readiness before building (pain, pattern, data, evals, risk) |
+| 003 | [Ondrel](day-003-ondrel/) | Guarding text before it reaches a model (secrets, personal data, instruction hijacks) |
 
 > There is nothing beautiful about running code and a complaining user.

@@ -1,0 +1,5 @@
+Support note for the delivery team.
+
+The customer asked for a refund and a confirmation by email. Their account
+reference is order 10482 and the delivery window is Friday morning. Please
+summarise the next steps for the team in three short lines.
