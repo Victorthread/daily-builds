@@ -12,5 +12,6 @@ animated explainer. Small enough to finish. Real enough to learn from.
 | 002 | [Vettaro](day-002-vettaro/) | Scoring workflows for agent readiness before building (pain, pattern, data, evals, risk) |
 | 003 | [Ondrel](day-003-ondrel/) | Guarding text before it reaches a model (secrets, personal data, instruction hijacks) |
 | 004 | [Sourvyn](day-004-sourvyn/) | Checking an AI answer claim by claim against the sources it cites (groundedness) |
+| 005 | [Mavune](day-005-mavune/) | Guarding AI spend before the call (per user and global budgets, bursts, reserve and settle) |
 
 > There is nothing beautiful about running code and a complaining user.
