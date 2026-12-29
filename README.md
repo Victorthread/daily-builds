@@ -14,5 +14,6 @@ animated explainer. Small enough to finish. Real enough to learn from.
 | 004 | [Sourvyn](day-004-sourvyn/) | Checking an AI answer claim by claim against the sources it cites (groundedness) |
 | 005 | [Mavune](day-005-mavune/) | Guarding AI spend before the call (per user and global budgets, bursts, reserve and settle) |
 | 006 | [Havren](day-006-havren/) | Guarding a webhook receiver (signature, freshness, replay, secret rotation) |
+| 007 | [Yalune](day-007-yalune/) | Gating agent tool calls by effect (allow, ask a person, or refuse; approval bound to one exact call) |
 
 > There is nothing beautiful about running code and a complaining user.
