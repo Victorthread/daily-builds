@@ -16,5 +16,6 @@ animated explainer. Small enough to finish. Real enough to learn from.
 | 006 | [Havren](day-006-havren/) | Guarding a webhook receiver (signature, freshness, replay, secret rotation) |
 | 007 | [Yalune](day-007-yalune/) | Gating agent tool calls by effect (allow, ask a person, or refuse; approval bound to one exact call) |
 | 008 | [Dovran](day-008-dovran/) | Guarding file uploads by their bytes, not their names (magic bytes, active content, hostile zips) |
+| 009 | [Jolmar](day-009-jolmar/) | Packing a conversation into a context window on purpose (pinned facts, reply reserve, labelled gaps) |
 
 > There is nothing beautiful about running code and a complaining user.
