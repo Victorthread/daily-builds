@@ -17,5 +17,6 @@ animated explainer. Small enough to finish. Real enough to learn from.
 | 007 | [Yalune](day-007-yalune/) | Gating agent tool calls by effect (allow, ask a person, or refuse; approval bound to one exact call) |
 | 008 | [Dovran](day-008-dovran/) | Guarding file uploads by their bytes, not their names (magic bytes, active content, hostile zips) |
 | 009 | [Jolmar](day-009-jolmar/) | Packing a conversation into a context window on purpose (pinned facts, reply reserve, labelled gaps) |
+| 010 | [Tavick](day-010-tavick/) | Deciding whether a retry helps or does the damage twice (transient vs permanent, idempotency keys, backoff with jitter) |
 
 > There is nothing beautiful about running code and a complaining user.
