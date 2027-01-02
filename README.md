@@ -18,5 +18,6 @@ animated explainer. Small enough to finish. Real enough to learn from.
 | 008 | [Dovran](day-008-dovran/) | Guarding file uploads by their bytes, not their names (magic bytes, active content, hostile zips) |
 | 009 | [Jolmar](day-009-jolmar/) | Packing a conversation into a context window on purpose (pinned facts, reply reserve, labelled gaps) |
 | 010 | [Tavick](day-010-tavick/) | Deciding whether a retry helps or does the damage twice (transient vs permanent, idempotency keys, backoff with jitter) |
+| 011 | [Kavort](day-011-kavort/) | Checking a URL before your server fetches it (private addresses, disguised IPs, DNS answers, redirect hops) |
 
 > There is nothing beautiful about running code and a complaining user.
